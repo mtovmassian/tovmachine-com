@@ -32,6 +32,8 @@
         src: "{{ caddy_tmp_dir }}/{{ caddy_archive }}"
         dest: "{{ caddy_tmp_dir }}"
         remote_src: true
+      # get_url does not download in check mode, so there is nothing to extract
+      when: not ansible_check_mode
 
     - name: Install Caddy executable
       ansible.builtin.copy:
@@ -41,6 +43,7 @@
         owner: root
         group: root
         mode: "0755"
+      when: not ansible_check_mode
       notify: Restart caddy
 
     - name: Create caddy system user
