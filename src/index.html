@@ -12,15 +12,18 @@
 
   <body>
     <div class="container">
-      <h2>Welcome to my production👷</h2>
+      <header>
+        <h1>Martin Tovmassian <span class="role">· DevOps Engineer</span></h1>
+        <p class="tagline">Welcome to my production.</p>
+      </header>
       <section>
-        <h3>Powered by</h3>
+        <h3>How it's built</h3>
         <ul>
-            <li>Oracle Cloud</li>
-            <li>Oracle Linux</li> 
-            <li>Caddy</li>
-            <li>Cloudflare</li>
+            <li><b>Infra</b>: Oracle Cloud Always Free VM, provisioned with Terraform</li>
+            <li><b>Host</b>: Oracle Linux, SELinux enforcing, firewalld, configured with Ansible</li>
+            <li><b>Serving / TLS</b>: Caddy</li>
         </ul>
+        <p>Everything as code: <a href="https://github.com/mtovmassian/tovmachine-com">source on GitHub</a>.</p>
       </section>
       <section>
         <h3>About me</h3>

@@ -7,9 +7,26 @@ body {
     padding: 0;
 }
 
-h2 {
+header {
     text-align: center;
+    margin-bottom: 24px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
     color: #4c8dde;
+}
+
+header h1 .role {
+    font-weight: normal;
+    color: #c9d1d9;
+}
+
+header .tagline {
+    margin: 6px 0 0 0;
+    font-style: italic;
+    color: #8b949e;
 }
 
 .container {
