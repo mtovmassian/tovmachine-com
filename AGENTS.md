@@ -7,7 +7,8 @@ Guidance for AI coding agents working in this repository.
 `tovmachine-com` is the source of [tovmachine.com](https://tovmachine.com), a minimal
 professional portfolio site for Martin Tovmassian (DevOps engineer). It is a static
 site served by [Caddy](https://caddyserver.com/), hosted on an Oracle Cloud Always
-Free VM running Oracle Linux, and fronted by Cloudflare.
+Free VM running Oracle Linux. Caddy terminates TLS itself (automatic HTTPS with
+Let's Encrypt); Cloudflare is used for DNS only, not as a proxy.
 
 The repo holds the site content and everything needed to run it: the infra
 (Terraform), the host provisioning and deployment (Ansible), and a local Docker

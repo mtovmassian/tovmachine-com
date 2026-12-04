@@ -23,6 +23,9 @@ Requires=network-online.target
 Type=notify
 User=caddy
 Group=caddy
+Environment=SITE_ADDRESS=tovmachine.com
+Environment=XDG_DATA_HOME=/var/lib/caddy
+Environment=XDG_CONFIG_HOME=/var/lib/caddy/config
 ExecStart=/usr/bin/caddy run --environ --config /etc/caddy/Caddyfile
 ExecReload=/usr/bin/caddy reload --config /etc/caddy/Caddyfile --force
 TimeoutStopSec=5s
